@@ -9,14 +9,14 @@ The application provides a simple and interactive way for groups to maintain a s
 ## 🚀 Live Demo
 
 🔗 **Deployed Project:**  
-PASTE_YOUR_DEPLOYED_LINK_HERE
+[PASTE_YOUR_DEPLOYED_LINK_HERE](https://anilan.github.io/CartShare/)
 
 ---
 
 ## 🎥 Project Demonstration Video
 
 🔗 **Video Explanation:**  
-PASTE_YOUR_VIDEO_LINK_HERE
+[PASTE_YOUR_VIDEO_LINK_HERE](https://drive.google.com/file/d/1rQbtXioi-Hv7yTdVMGrxRmHLy3IYIfaC/view?usp=sharing)
 
 ---
 
